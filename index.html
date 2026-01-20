@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="whole">
+        <div class="navbar">
+            <div class="starting_page">
+                Welcome For The Online Quiz!
+            </div>
+            <div class="my_button">
+                <button onclick="hideDiv()">Get Started</button>
+            </div>
+        </div>
+    </div>
+    <div class="home_page">
+        <p class="head">Online Quiz</p>
+        <div class="question_outer">
+            <div class="question_head">Question-</div>
+            <div class="question">
+                <p class="question_text">please wait...</p>
+                <div class="options">
+                    <div class="option1">1.</div>
+                    <div class="option2">2.</div>
+                </div>
+                <div class="options">
+                    <div class="option3">3.</div>
+                    <div class="option4">4.</div>
+                </div>
+            </div>
+            <button class="next" onclick="api()">Next</button>
+        </div>
+    </div>
+    <div class="connection">
+        <div class="lost">
+            Connection Lost....
+            <I class="fa-solid fa-wifi-slash"></I>
+        </div>
+    </div>
+    <div class="your_result">
+        <div class="Your_result">
+            Your Result
+            <div class="score">
+                score:
+            </div>
+        </div>       
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
